@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp"
+  },
+  "home": {
+    "badge": "Golden Edge Signature — Premium digital",
+    "headlineA": "Full Stack",
+    "headlineB": "Developer",
+    "headlineC": "& Digital Solutions",
+    "subtitle": "I build modern web experiences, AI automation and smart-home solutions — product mindset, premium design and clean code.",
+    "ctaServices": "Explore my services",
+    "ctaContact": "Contact me",
+    "ctaCV": "Download my CV",
+    "cards": {
+      "webTitle": "Web & Mobile",
+      "webDesc": "Websites, dashboards, e-commerce",
+      "iaTitle": "AI & Automation",
+      "iaDesc": "Chatbots, workflows, leads",
+      "domTitle": "Smart Home",
+      "domDesc": "Security, comfort, scenarios"
+    },
+    "profile": {
+      "title": "Profile",
+      "status": "Available",
+      "stack": "React • PHP • WordPress • SEO • UI/UX • AI • Smart Home"
+    },
+    "titles": ["Full Stack Developer", "UI/UX & Motion", "AI & Automation", "Smart Home & Domotics"]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "A selection of product-driven projects focused on design and performance.",
+    "soonGithub": "GitHub (soon)",
+    "soonLive": "Live (soon)"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "For clients (SMEs) and internships: I build useful, clean, maintainable solutions."
+  },
+  "about": {
+    "title": "About",
+    "headline": "Solution-oriented Full Stack Developer.",
+    "p1": "I design modern, useful and maintainable digital products. I like understanding the need, proposing a clear solution, and delivering it with a clean architecture and solid UX.",
+    "p2": "I’m also deeply interested in AI, process automation and smart-home solutions to build efficient, intelligent experiences.",
+    "cta": "Chat on WhatsApp"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Need a website, app, AI automation or smart-home solution? Let’s talk.",
+    "waTitle": "WhatsApp",
+    "waDesc": "Fast reply, simple discussion, we move quickly.",
+    "waBtn": "Open WhatsApp",
+    "mailTitle": "Email",
+    "mailDesc": "You can email me directly here.",
+    "mailBtn": "Send an email"
+  }
+}

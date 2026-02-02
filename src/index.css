@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* =========================
+   GOLDEN EDGE SIGNATURE
+   ========================= */
+:root{
+  --bg-0:#0B1C2D;   /* bleu profond */
+  --bg-1:#0F1115;   /* noir atténué */
+  --text:#F5F5F0;   /* blanc chaud */
+  --muted:#B7C0CB;  /* gris doux */
+  --gold:#D4AF37;   /* doré */
+  --gold-2:#E6C86E; /* doré hover */
+  --blue:#2E7CF6;   /* glow bleu */
+}
+
+/* Page base */
+html, body, #root {
+  height: 100%;
+}
+
+body{
+  margin:0;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 800px at 20% 10%, rgba(46,124,246,0.22), transparent 60%),
+    radial-gradient(900px 700px at 80% 20%, rgba(212,175,55,0.18), transparent 58%),
+    radial-gradient(900px 700px at 60% 90%, rgba(212,175,55,0.10), transparent 58%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+  overflow-x: hidden;
+}
+
+/* Grain premium */
+.ge-grain{
+  position: relative;
+}
+.ge-grain::before{
+  content:"";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .16;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+/* Aura animée */
+.ge-aurora{
+  position: absolute;
+  inset: -80px;
+  pointer-events: none;
+  filter: blur(50px);
+  opacity: .65;
+  background:
+    radial-gradient(600px 420px at 25% 20%, rgba(46,124,246,0.25), transparent 55%),
+    radial-gradient(520px 380px at 75% 25%, rgba(212,175,55,0.23), transparent 58%),
+    radial-gradient(520px 380px at 55% 80%, rgba(212,175,55,0.12), transparent 60%);
+  animation: auroraMove 9s ease-in-out infinite;
+}
+
+@keyframes auroraMove{
+  0%   { transform: translate3d(0,0,0) scale(1); }
+  50%  { transform: translate3d(-20px, 10px, 0) scale(1.03); }
+  100% { transform: translate3d(0,0,0) scale(1); }
+}
+
+/* Scrollbar légère */
+::-webkit-scrollbar{ width: 10px; }
+::-webkit-scrollbar-thumb{
+  background: rgba(245,245,240,0.14);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover{
+  background: rgba(245,245,240,0.22);
+}
+
+/* Classe utilitaire : texte doré */
+.ge-gold{
+  color: var(--gold);
+}
+
+/* Focus */
+:focus-visible{
+  outline: 2px solid rgba(212,175,55,0.65);
+  outline-offset: 3px;
+}
