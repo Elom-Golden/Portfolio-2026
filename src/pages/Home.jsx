@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import HomeDemo from "../components/HomeDemo";
+import Typed from "../components/Typed";
 import ContactForm from "../components/ContactForm";
 import { Reveal, Words } from "../components/Reveal";
 import { Duo } from "../components/Shots";
@@ -19,7 +20,7 @@ export default function Home({ theme, setTheme }) {
     <>
       <section className="hero wrap">
         <div className="hero-text">
-          <Words as="h1">{t("hero.title")}</Words>
+          <Typed key={lang} phrases={list("hero.titles")} />
           <p>{t("hero.text")}</p>
           <div className="actions">
             <Link className="btn btn-main" to="/" state={{ section: "projets" }}>{t("hero.projects")}</Link>
@@ -74,6 +75,20 @@ export default function Home({ theme, setTheme }) {
           <Reveal className="about-text">
             <p className="lead">{t("about.lead")}</p>
             <p>{t("about.text")}</p>
+          </Reveal>
+
+          <h3>{t("about.workTitle")}</h3>
+          <Reveal as="ol" className="rows timeline">
+            {list("about.work").map((x) => (
+              <li key={x.title}>
+                <span className="muted">{x.date}</span>
+                <div>
+                  <strong>{x.title}</strong><span className="muted">{x.place}</span>
+                  <p>{x.text}</p>
+                  <Link className="link" to={`/projets/${x.project}`}>{t("projects.open")}</Link>
+                </div>
+              </li>
+            ))}
           </Reveal>
 
           <h3>{t("about.timelineTitle")}</h3>

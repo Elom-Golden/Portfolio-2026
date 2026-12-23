@@ -14,7 +14,7 @@ npm run lint
 - Textes : `src/i18n/fr.json` et `src/i18n/en.json`
 - Projets : `src/data/projects.js`, images dans `public/projects/`
 - Coordonnées : `src/data/links.js`
-- CV : remplacer `public/cv.pdf`
+- CV : modifier `cv/cv.html`, puis l’imprimer en PDF vers `public/cv.pdf`
 - Photo : remplacer `public/portrait.webp` (format 4:5)
 - Couleurs : variables en haut de `src/index.css`
 - Animations : section « Apparitions » de `src/index.css` ; fond animé : `src/components/Backdrop.jsx`

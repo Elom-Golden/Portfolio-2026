@@ -2,7 +2,7 @@
   "meta": { "title": "Elom Joël Attisso, développeur full stack à Lomé" },
   "nav": { "projects": "Projets", "services": "Services", "about": "Parcours", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Fermer", "skip": "Aller au contenu", "toDay": "Passer en mode jour", "toNight": "Passer en mode nuit", "lang": "Switch to English" },
   "hero": {
-    "title": "Des applications web et mobiles. Et des maisons qui leur répondent.",
+    "titles": ["Des applications web et mobiles. Et des maisons qui leur répondent.", "Des outils de gestion pensés pour votre métier.", "Des tâches répétitives qui se font sans vous.", "Des affiches et des visuels qui se remarquent."],
     "text": "Je suis Joël Elom Attisso, développeur full stack à Lomé. Je cherche un poste ou un stage en entreprise, et je prends des projets clients.",
     "projects": "Voir les projets",
     "cv": "Télécharger le CV"
@@ -48,6 +48,10 @@
     "lead": "J’aime comprendre le besoin, proposer une solution claire, puis la livrer proprement.",
     "text": "J’ai obtenu mon BTS en développement d’applications en 2025, puis j’ai approfondi le web avec la formation D-CLIC de l’OIF. Je viens aussi du graphisme : l’interface compte pour moi autant que le code.",
     "photo": "Portrait de Joël Elom Attisso",
+    "workTitle": "Expérience",
+    "work": [
+      { "date": "2026", "title": "Stage chez Enagnon Transport", "place": "Société d’import-export, Lomé", "text": "J’ai conçu et développé l’application qui organise et suit l’activité de l’entreprise. J’y ai appris à partir des besoins du terrain pour construire un outil concret.", "project": "enagnon-transport" }
+    ],
     "timelineTitle": "Formation",
     "timeline": [
       { "date": "Janv. 2025 à janv. 2026", "title": "D-CLIC, développement web avancé", "place": "Organisation internationale de la Francophonie" },

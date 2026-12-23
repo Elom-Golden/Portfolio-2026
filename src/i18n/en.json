@@ -2,7 +2,7 @@
   "meta": { "title": "Elom Joël Attisso, full stack developer in Lomé" },
   "nav": { "projects": "Projects", "services": "Services", "about": "Background", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Close", "skip": "Skip to content", "toDay": "Switch to day mode", "toNight": "Switch to night mode", "lang": "Passer en français" },
   "hero": {
-    "title": "Web and mobile apps. And homes that answer them.",
+    "titles": ["Web and mobile apps. And homes that answer them.", "Management tools designed around your work.", "Repetitive tasks that get done without you.", "Posters and visuals that get noticed."],
     "text": "I’m Joël Elom Attisso, a full stack developer in Lomé, Togo. I’m looking for a job or an internship, and I take on client projects.",
     "projects": "See the projects",
     "cv": "Download my CV (French)"
@@ -48,6 +48,10 @@
     "lead": "I like to understand the need, propose a clear solution, then deliver it properly.",
     "text": "I earned my BTS diploma in application development in 2025, then went further into the web with the OIF’s D-CLIC programme. I also trained in graphic design, so the interface matters to me as much as the code.",
     "photo": "Portrait of Joël Elom Attisso",
+    "workTitle": "Experience",
+    "work": [
+      { "date": "2026", "title": "Internship at Enagnon Transport", "place": "Import-export company, Lomé", "text": "I designed and built the app that organises and tracks the company’s activity. Working inside the business taught me to start from real needs and turn them into a practical tool.", "project": "enagnon-transport" }
+    ],
     "timelineTitle": "Education",
     "timeline": [
       { "date": "Jan 2025 to Jan 2026", "title": "D-CLIC, advanced web development", "place": "Organisation internationale de la Francophonie" },

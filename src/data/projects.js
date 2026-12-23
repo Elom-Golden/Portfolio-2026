@@ -14,7 +14,7 @@ const projects = [
       en: "The app follows the order of the actual work. A client drops off goods, the reception is recorded, parcels are assigned to a voyage, then the deposit slip is issued. The screenshots show demo data.",
     },
     status: { fr: "Interface fonctionnelle, serveur Laravel à raccorder", en: "Working interface, Laravel backend to be connected" },
-    role: { fr: "Conception et développement de l’interface", en: "Interface design and development" },
+    role: { fr: "Conception et développement, pendant mon stage dans l’entreprise", en: "Design and development, during my internship at the company" },
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Query", "Zod"],
     points: {
       fr: ["Enregistrement d’un dépôt en cinq étapes", "Suivi de chaque colis, de la réception à la livraison", "Voyages entre le Togo et le Gabon, avec les colis chargés", "Bordereaux de dépôt prêts à imprimer", "Accès selon le rôle et journal des actions"],
