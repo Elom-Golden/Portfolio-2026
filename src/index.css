@@ -146,9 +146,8 @@ main:focus { outline: none; }
 
 /* Une présentation sur deux est inversée */
 @media (min-width: 60.01rem) {
-  .project:nth-of-type(even) { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
-  .project:nth-of-type(even) .duo { order: 2; padding: 0 0 3.5% 7%; }
-  .project:nth-of-type(even) .shot-mob { right: auto; left: 0; }
+  .project:not(.project-plain):nth-of-type(even) { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+  .project:not(.project-plain):nth-of-type(even) .duo { order: 2; }
 }
 
 /* Services */
@@ -234,7 +233,7 @@ figure.is-mob:nth-child(3) { transition-delay: .12s; } figure.is-mob:nth-child(4
 
 /* Projets : l'écran s'ouvre comme un volet, puis le téléphone se pose */
 .rv .duo .shot-desk { clip-path: inset(0 100% 0 0 round 10px); transition: clip-path 1.1s cubic-bezier(.7, 0, .15, 1); }
-.project:nth-of-type(even) .duo .shot-desk { clip-path: inset(0 0 0 100% round 10px); }
+.project:not(.project-plain):nth-of-type(even) .duo .shot-desk { clip-path: inset(0 0 0 100% round 10px); }
 .rv.in .duo .shot-desk { clip-path: inset(0 0 0 0 round 10px); }
 .rv .duo .shot-mob { opacity: 0; transform: translateY(35%) rotate(6deg); transition: opacity .5s .65s, transform 1s .65s var(--ease), outline-color .6s; }
 .rv.in .duo .shot-mob { opacity: 1; transform: none; }

@@ -2,6 +2,36 @@
 // et remplir links.live dès que le site est en ligne (le bouton apparaît tout seul).
 const projects = [
   {
+    id: "enagnon-transport",
+    title: "Enagnon Transport",
+    year: "2026",
+    summary: {
+      fr: "L’outil de gestion d’une société d’import-export de Lomé : chaque colis est suivi du dépôt jusqu’à la livraison au Gabon.",
+      en: "The management tool of an import-export company in Lomé: every parcel is tracked from drop-off to delivery in Gabon.",
+    },
+    description: {
+      fr: "L’application suit l’ordre réel du métier. Un client dépose sa marchandise, la réception est enregistrée, les colis sont rattachés à un voyage, puis le bordereau est établi. Les captures montrent des données de démonstration.",
+      en: "The app follows the order of the actual work. A client drops off goods, the reception is recorded, parcels are assigned to a voyage, then the deposit slip is issued. The screenshots show demo data.",
+    },
+    status: { fr: "Interface fonctionnelle, serveur Laravel à raccorder", en: "Working interface, Laravel backend to be connected" },
+    role: { fr: "Conception et développement de l’interface", en: "Interface design and development" },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Query", "Zod"],
+    points: {
+      fr: ["Enregistrement d’un dépôt en cinq étapes", "Suivi de chaque colis, de la réception à la livraison", "Voyages entre le Togo et le Gabon, avec les colis chargés", "Bordereaux de dépôt prêts à imprimer", "Accès selon le rôle et journal des actions"],
+      en: ["Five-step drop-off registration", "Tracking of each parcel, from reception to delivery", "Voyages between Togo and Gabon, with their loaded parcels", "Print-ready deposit slips", "Role-based access and an activity log"],
+    },
+    links: { live: "", github: "" },
+    desk: "enagnon-login-desk",
+    mob: "enagnon-parcel-mob",
+    gallery: [
+      { img: "enagnon-parcel-desk", kind: "desk", fr: "Le suivi d’un colis", en: "Tracking a parcel" },
+      { img: "enagnon-receptions-mob", kind: "mob", fr: "Les réceptions", en: "Receptions" },
+      { img: "enagnon-parcels-mob", kind: "mob", fr: "La liste des colis", en: "The parcel list" },
+      { img: "enagnon-voyages-mob", kind: "mob", fr: "Les voyages", en: "Voyages" },
+      { img: "enagnon-voyage-desk", kind: "desk", fr: "Le détail d’un voyage", en: "A voyage in detail" },
+    ],
+  },
+  {
     id: "yiroplay-movie",
     title: "Yiroplay Movie",
     year: "2026",
