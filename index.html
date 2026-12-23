@@ -1,10 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-mode="night">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
+    <title>Elom Joël Attisso, développeur full stack à Lomé</title>
+    <meta name="description" content="Portfolio de Joël Elom Attisso, développeur full stack à Lomé (Togo) : applications web et mobiles, automatisation et maison connectée." />
+    <meta name="theme-color" content="#0a1533" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Elom Joël Attisso, développeur full stack à Lomé" />
+    <meta property="og:description" content="Applications web et mobiles, automatisation et maison connectée." />
+    <meta property="og:image" content="/og.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try { if (localStorage.getItem("theme") === "day") document.documentElement.dataset.mode = "day"; } catch { /* stockage bloqué */ }
+    </script>
   </head>
   <body>
     <div id="root"></div>

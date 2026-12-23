@@ -1,61 +1,84 @@
 {
-  "nav": {
-    "home": "Home",
-    "projects": "Projects",
-    "services": "Services",
-    "about": "About",
-    "contact": "Contact",
-    "whatsapp": "WhatsApp"
+  "meta": { "title": "Elom Joël Attisso, full stack developer in Lomé" },
+  "nav": { "projects": "Projects", "services": "Services", "about": "Background", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Close", "skip": "Skip to content", "toDay": "Switch to day mode", "toNight": "Switch to night mode", "lang": "Passer en français" },
+  "hero": {
+    "title": "Web and mobile apps. And homes that answer them.",
+    "text": "I’m Joël Elom Attisso, a full stack developer in Lomé, Togo. I’m looking for a job or an internship, and I take on client projects.",
+    "projects": "See the projects",
+    "cv": "Download my CV (French)"
   },
-  "home": {
-    "badge": "Golden Edge Signature — Premium digital",
-    "headlineA": "Full Stack",
-    "headlineB": "Developer",
-    "headlineC": "& Digital Solutions",
-    "subtitle": "I build modern web experiences, AI automation and smart-home solutions — product mindset, premium design and clean code.",
-    "ctaServices": "Explore my services",
-    "ctaContact": "Contact me",
-    "ctaCV": "Download my CV",
-    "cards": {
-      "webTitle": "Web & Mobile",
-      "webDesc": "Websites, dashboards, e-commerce",
-      "iaTitle": "AI & Automation",
-      "iaDesc": "Chatbots, workflows, leads",
-      "domTitle": "Smart Home",
-      "domDesc": "Security, comfort, scenarios"
-    },
-    "profile": {
-      "title": "Profile",
-      "status": "Available",
-      "stack": "React • PHP • WordPress • SEO • UI/UX • AI • Smart Home"
-    },
-    "titles": ["Full Stack Developer", "UI/UX & Motion", "AI & Automation", "Smart Home & Domotics"]
+  "demo": {
+    "label": "Demo: a smart home controlled by message",
+    "hint": "Send the house a message, or tap a room.",
+    "rooms": { "salon": "Living room", "chambre": "Bedroom", "bureau": "Office", "entree": "Hall" },
+    "on": "on", "off": "off",
+    "hello": "Good evening. The living room and office are lit.",
+    "manual": { "on": "{{room}}: light on.", "off": "{{room}}: light off." },
+    "commands": {
+      "home": { "say": "I’m home", "reply": "Welcome back. Hall and living room on, alarm off." },
+      "work": { "say": "I’m working", "reply": "Office on, everything else is off." },
+      "leave": { "say": "I’m leaving", "reply": "Everything is off. Alarm set." },
+      "day": { "say": "Let the daylight in", "reply": "There. The whole site is now in day mode." },
+      "night": { "say": "Night mode", "reply": "Done. The whole site is back in night mode." }
+    }
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "A selection of product-driven projects focused on design and performance.",
-    "soonGithub": "GitHub (soon)",
-    "soonLive": "Live (soon)"
+    "intro": "Two streaming platforms designed for Africa, and a voting tool for events.",
+    "open": "View project",
+    "code": "Code on GitHub",
+    "live": "Visit the site",
+    "back": "All projects",
+    "next": "Next project",
+    "status": "Status", "role": "My role", "stack": "Technologies",
+    "points": "What’s in the project",
+    "missing": "This project doesn’t exist or has moved."
   },
   "services": {
     "title": "Services",
-    "subtitle": "For clients (SMEs) and internships: I build useful, clean, maintainable solutions."
+    "intro": "For small businesses, shops and households. I offer these services under the name Golden Edge Digital.",
+    "items": [
+      { "title": "Websites and apps", "text": "From a company site to a dashboard, with an interface that stays clear and fast on a small phone.", "list": ["Company site and SEO", "Online shop", "React web app", "APIs and integrations"] },
+      { "title": "Automation and AI", "text": "Repeat questions, orders and follow-ups can be handled without you.", "list": ["WhatsApp or Messenger chatbot", "Answers to common questions", "Lead and order tracking", "Support assistant"] },
+      { "title": "Smart home", "text": "Installation and setup, with scenes that fit the way you live.", "list": ["Connected lighting and devices", "Sensors, cameras and alerts", "Custom scenes", "Support and maintenance"] }
+    ]
   },
   "about": {
-    "title": "About",
-    "headline": "Solution-oriented Full Stack Developer.",
-    "p1": "I design modern, useful and maintainable digital products. I like understanding the need, proposing a clear solution, and delivering it with a clean architecture and solid UX.",
-    "p2": "I’m also deeply interested in AI, process automation and smart-home solutions to build efficient, intelligent experiences.",
-    "cta": "Chat on WhatsApp"
+    "title": "Background",
+    "lead": "I like to understand the need, propose a clear solution, then deliver it properly.",
+    "text": "I earned my BTS diploma in application development in 2025, then went further into the web with the OIF’s D-CLIC programme. I also trained in graphic design, so the interface matters to me as much as the code.",
+    "photo": "Portrait of Joël Elom Attisso",
+    "timelineTitle": "Education",
+    "timeline": [
+      { "date": "Jan 2025 to Jan 2026", "title": "D-CLIC, advanced web development", "place": "Organisation internationale de la Francophonie" },
+      { "date": "July 2025", "title": "BTS in application development", "place": "DEFITECH, Lomé" },
+      { "date": "Jan to Feb 2025", "title": "Graphic design course", "place": "Posters, flyers and visuals" },
+      { "date": "2022", "title": "Baccalauréat", "place": "C.S. Le Savoir, Lomé" }
+    ],
+    "skillsTitle": "Skills",
+    "skills": [
+      { "name": "Interfaces", "list": "HTML, CSS, JavaScript, React, Next.js" },
+      { "name": "Mobile", "list": "Flutter, Dart, Java" },
+      { "name": "Server", "list": "PHP, Laravel, MySQL" },
+      { "name": "Visual", "list": "Photoshop, video editing" },
+      { "name": "Home", "list": "Home automation" },
+      { "name": "Languages", "list": "French, English" }
+    ]
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Need a website, app, AI automation or smart-home solution? Let’s talk.",
-    "waTitle": "WhatsApp",
-    "waDesc": "Fast reply, simple discussion, we move quickly.",
-    "waBtn": "Open WhatsApp",
-    "mailTitle": "Email",
-    "mailDesc": "You can email me directly here.",
-    "mailBtn": "Send an email"
-  }
+    "title": "Let’s talk",
+    "intro": "Write your message here. It opens in WhatsApp or your email app, ready to send.",
+    "subject": "It’s about",
+    "subjects": { "job": "A job or internship", "client": "A website or app", "auto": "An automation", "home": "A smart home" },
+    "name": "Your name",
+    "message": "Your message",
+    "placeholder": "A few lines on the context, the need and the timing",
+    "whatsapp": "Open in WhatsApp",
+    "email": "Open in my email app",
+    "error": "Write a few words in the message first.",
+    "hello": "Hello Elom,",
+    "about": "I’m writing about:",
+    "direct": "Direct contact"
+  },
+  "footer": { "place": "Lomé, Togo", "top": "Back to top" }
 }

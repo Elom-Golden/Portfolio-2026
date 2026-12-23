@@ -1,35 +1,57 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useEffect, useState } from "react";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import Home from "./pages/Home";
+import Project from "./pages/Project";
+import { read, save } from "./lib/storage";
 
-function App() {
-  const [count, setCount] = useState(0)
+function ScrollManager() {
+  const { pathname, state, key } = useLocation();
+  useEffect(() => {
+    const target = state?.section && document.getElementById(state.section);
+    if (target) target.scrollIntoView();
+    else window.scrollTo({ top: 0, behavior: "instant" });
+  }, [pathname, state, key]);
+  return null;
+}
+
+const toSection = (section) => <Navigate to="/" state={{ section }} replace />;
+
+export default function App() {
+  const { t } = useTranslation();
+  const [theme, setTheme] = useState(() => (read("theme") === "day" ? "day" : "night"));
+
+  useEffect(() => {
+    document.documentElement.dataset.mode = theme;
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", theme === "day" ? "#e9effb" : "#0a1533");
+    save("theme", theme);
+  }, [theme]);
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <a className="skip" href="#contenu" onClick={(e) => {
+        e.preventDefault();
+        document.getElementById("contenu")?.focus();
+      }}>{t("nav.skip")}</a>
+      <ScrollManager />
+      <Header theme={theme} setTheme={setTheme} />
+      <main id="contenu" tabIndex={-1}>
+        <Routes>
+          <Route path="/" element={<Home theme={theme} setTheme={setTheme} />} />
+          <Route path="/projets/:id" element={<Project />} />
+          {/* Anciennes adresses du site */}
+          <Route path="/projects" element={toSection("projets")} />
+          <Route path="/services" element={toSection("services")} />
+          <Route path="/about" element={toSection("parcours")} />
+          <Route path="/contact" element={toSection("contact")} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      <Footer />
     </>
-  )
+  );
 }
-
-export default App

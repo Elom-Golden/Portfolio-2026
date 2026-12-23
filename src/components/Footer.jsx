@@ -1,15 +1,12 @@
+import { useTranslation } from "react-i18next";
+
 export default function Footer() {
+  const { t } = useTranslation();
   return (
-    <footer className="border-t border-white/10 bg-black/10">
-      <div className="max-w-6xl mx-auto px-5 md:px-8 py-10 text-sm text-ge-muted">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-          <div>
-            © {new Date().getFullYear()} <span className="text-ge-text font-semibold">Elom Joël Attisso</span>
-          </div>
-          <div className="text-ge-muted">
-            React • Tailwind • Framer Motion • FR/EN
-          </div>
-        </div>
+    <footer className="footer">
+      <div className="wrap footer-row">
+        <span>© {new Date().getFullYear()} Joël Elom Attisso, {t("footer.place")}</span>
+        <button type="button" className="link" onClick={() => window.scrollTo({ top: 0 })}>{t("footer.top")}</button>
       </div>
     </footer>
   );

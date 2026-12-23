@@ -1,16 +1,22 @@
-# React + Vite
+# Portfolio 2026, Elom Joël Attisso
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site bilingue (français, anglais) en React et Vite, sans framework CSS.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev      # développement
+npm run build    # version de production, dans dist/
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Modifier le contenu
 
-## React Compiler
+- Textes : `src/i18n/fr.json` et `src/i18n/en.json`
+- Projets : `src/data/projects.js`, images dans `public/projects/`
+- Coordonnées : `src/data/links.js`
+- CV : remplacer `public/cv.pdf`
+- Photo : remplacer `public/portrait.webp` (format 4:5)
+- Couleurs : variables en haut de `src/index.css`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`npm run build:preview` produit un aperçu autonome, sans réécriture d'adresses.
+`vercel.json` renvoie toutes les adresses vers `index.html`. Sur un autre hébergeur, prévoir la même règle.

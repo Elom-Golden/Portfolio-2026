@@ -1,61 +1,84 @@
 {
-  "nav": {
-    "home": "Accueil",
-    "projects": "Projets",
-    "services": "Services",
-    "about": "À propos",
-    "contact": "Contact",
-    "whatsapp": "WhatsApp"
+  "meta": { "title": "Elom Joël Attisso, développeur full stack à Lomé" },
+  "nav": { "projects": "Projets", "services": "Services", "about": "Parcours", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Fermer", "skip": "Aller au contenu", "toDay": "Passer en mode jour", "toNight": "Passer en mode nuit", "lang": "Switch to English" },
+  "hero": {
+    "title": "Des applications web et mobiles. Et des maisons qui leur répondent.",
+    "text": "Je suis Joël Elom Attisso, développeur full stack à Lomé. Je cherche un poste ou un stage en entreprise, et je prends des projets clients.",
+    "projects": "Voir les projets",
+    "cv": "Télécharger le CV"
   },
-  "home": {
-    "badge": "Golden Edge Signature — Premium digital",
-    "headlineA": "Développeur",
-    "headlineB": "Full Stack",
-    "headlineC": "& Solutions Digitales",
-    "subtitle": "Je conçois des expériences web modernes, des automatisations IA et des solutions domotiques — avec une approche produit, un design premium et un code propre.",
-    "ctaServices": "Découvrir mes services",
-    "ctaContact": "Me contacter",
-    "ctaCV": "Télécharger mon CV",
-    "cards": {
-      "webTitle": "Web & Mobile",
-      "webDesc": "Sites, dashboards, e-commerce",
-      "iaTitle": "IA & Automatisation",
-      "iaDesc": "Chatbots, workflows, leads",
-      "domTitle": "Domotique",
-      "domDesc": "Smart home, sécurité, scénarios"
-    },
-    "profile": {
-      "title": "Profil",
-      "status": "Disponible",
-      "stack": "React • PHP • WordPress • SEO • UI/UX • IA • Domotique"
-    },
-    "titles": ["Développeur Full Stack", "UI/UX & Motion", "IA & Automatisation", "Domotique & Smart Home"]
+  "demo": {
+    "label": "Démonstration : une maison connectée commandée par message",
+    "hint": "Envoyez un message à la maison, ou touchez une pièce.",
+    "rooms": { "salon": "Salon", "chambre": "Chambre", "bureau": "Bureau", "entree": "Entrée" },
+    "on": "allumé", "off": "éteint",
+    "hello": "Bonsoir. Le salon et le bureau sont allumés.",
+    "manual": { "on": "{{room}} : lumière allumée.", "off": "{{room}} : lumière éteinte." },
+    "commands": {
+      "home": { "say": "Je rentre", "reply": "Bienvenue. Entrée et salon allumés, alarme coupée." },
+      "work": { "say": "Je travaille", "reply": "Bureau allumé, le reste est éteint." },
+      "leave": { "say": "Je pars", "reply": "Tout est éteint. Alarme activée." },
+      "day": { "say": "Fais entrer le jour", "reply": "Voilà. Tout le site est passé en mode jour." },
+      "night": { "say": "Mode nuit", "reply": "C’est fait. Tout le site est repassé en mode nuit." }
+    }
   },
   "projects": {
     "title": "Projets",
-    "subtitle": "Une sélection de projets orientés produit, design et performance.",
-    "soonGithub": "GitHub (bientôt)",
-    "soonLive": "Live (bientôt)"
+    "intro": "Deux plateformes de streaming pensées pour l’Afrique, et un outil de vote pour l’événementiel.",
+    "open": "Voir le projet",
+    "code": "Code sur GitHub",
+    "live": "Voir en ligne",
+    "back": "Tous les projets",
+    "next": "Projet suivant",
+    "status": "État", "role": "Mon rôle", "stack": "Technologies",
+    "points": "Ce que contient le projet",
+    "missing": "Ce projet n’existe pas ou a changé d’adresse."
   },
   "services": {
     "title": "Services",
-    "subtitle": "Pour les clients (PME) comme pour les stages : je construis des solutions utiles, propres et maintenables."
+    "intro": "Pour les PME, les commerces et les particuliers. Ces prestations sont proposées sous le nom Golden Edge Digital.",
+    "items": [
+      { "title": "Sites et applications", "text": "Du site vitrine au tableau de bord, avec une interface claire et rapide, même sur un petit téléphone.", "list": ["Site vitrine et référencement", "Boutique en ligne", "Application web React", "API et intégrations"] },
+      { "title": "Automatisation et IA", "text": "Les questions qui reviennent, les commandes et les relances peuvent se traiter sans vous.", "list": ["Chatbot WhatsApp ou Messenger", "Réponses aux questions fréquentes", "Suivi des prospects et des commandes", "Assistant de support"] },
+      { "title": "Maison connectée", "text": "Installation et réglage, avec des scénarios adaptés à votre façon de vivre.", "list": ["Éclairage et équipements connectés", "Capteurs, caméras et alertes", "Scénarios sur mesure", "Assistance et maintenance"] }
+    ]
   },
   "about": {
-    "title": "À propos",
-    "headline": "Développeur Full Stack orienté solutions.",
-    "p1": "Je conçois des produits digitaux modernes, utiles et maintenables. J’aime comprendre le besoin, proposer une solution claire, puis la livrer avec une architecture propre et une UX soignée.",
-    "p2": "En parallèle, je m’intéresse fortement à l’IA, à l’automatisation des processus et aux solutions de domotique pour créer des expériences intelligentes et efficaces.",
-    "cta": "Discuter sur WhatsApp"
+    "title": "Parcours",
+    "lead": "J’aime comprendre le besoin, proposer une solution claire, puis la livrer proprement.",
+    "text": "J’ai obtenu mon BTS en développement d’applications en 2025, puis j’ai approfondi le web avec la formation D-CLIC de l’OIF. Je viens aussi du graphisme : l’interface compte pour moi autant que le code.",
+    "photo": "Portrait de Joël Elom Attisso",
+    "timelineTitle": "Formation",
+    "timeline": [
+      { "date": "Janv. 2025 à janv. 2026", "title": "D-CLIC, développement web avancé", "place": "Organisation internationale de la Francophonie" },
+      { "date": "Juillet 2025", "title": "BTS en développement d’applications", "place": "DEFITECH, Lomé" },
+      { "date": "Janv. à févr. 2025", "title": "Formation en graphisme", "place": "Affiches, flyers et visuels" },
+      { "date": "2022", "title": "Baccalauréat", "place": "C.S. Le Savoir, Lomé" }
+    ],
+    "skillsTitle": "Compétences",
+    "skills": [
+      { "name": "Interfaces", "list": "HTML, CSS, JavaScript, React, Next.js" },
+      { "name": "Mobile", "list": "Flutter, Dart, Java" },
+      { "name": "Serveur", "list": "PHP, Laravel, MySQL" },
+      { "name": "Image", "list": "Photoshop, montage vidéo" },
+      { "name": "Maison", "list": "Domotique" },
+      { "name": "Langues", "list": "Français, anglais" }
+    ]
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Tu veux un site, une app, une automatisation IA ou une solution domotique ? On peut en discuter.",
-    "waTitle": "WhatsApp",
-    "waDesc": "Réponse rapide, échange simple, on avance vite.",
-    "waBtn": "Ouvrir WhatsApp",
-    "mailTitle": "Email",
-    "mailDesc": "Tu peux m’écrire directement ici.",
-    "mailBtn": "Envoyer un email"
-  }
+    "title": "Parlons-en",
+    "intro": "Écrivez votre message ici. Il s’ouvrira dans WhatsApp ou dans votre messagerie, prêt à envoyer.",
+    "subject": "C’est à propos de",
+    "subjects": { "job": "Un poste ou un stage", "client": "Un site ou une application", "auto": "Une automatisation", "home": "Une maison connectée" },
+    "name": "Votre nom",
+    "message": "Votre message",
+    "placeholder": "Quelques lignes sur le contexte, le besoin et les délais",
+    "whatsapp": "Ouvrir dans WhatsApp",
+    "email": "Ouvrir dans ma messagerie",
+    "error": "Écrivez d’abord quelques mots dans le message.",
+    "hello": "Bonjour Elom,",
+    "about": "Je vous écris à propos de :",
+    "direct": "En direct"
+  },
+  "footer": { "place": "Lomé, Togo", "top": "Haut de page" }
 }
