@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import HomeDemo from "../components/HomeDemo";
+import ServiceIcon from "../components/ServiceIcon";
 import Typed from "../components/Typed";
 import ContactForm from "../components/ContactForm";
 import { Reveal, Words } from "../components/Reveal";
@@ -76,7 +77,7 @@ export default function Home({ theme, setTheme }) {
           <div className="services">
             {list("services.items").map((s) => (
               <Reveal key={s.title} className="service">
-                <h3>{s.title}</h3>
+                <h3><ServiceIcon name={s.icon} />{s.title}</h3>
                 <p>{s.text}</p>
                 <ul>{s.list.map((x) => <li key={x}>{x}</li>)}</ul>
               </Reveal>
@@ -87,7 +88,7 @@ export default function Home({ theme, setTheme }) {
 
       <section id="parcours" className="section wrap about">
         <Reveal className="about-side">
-          <img src={asset("portrait.webp")} width="800" height="1000" alt={t("about.photo")} loading="lazy" />
+          <img src={asset("portrait.webp")} width="719" height="1080" alt={t("about.photo")} loading="lazy" />
         </Reveal>
         <div className="about-main">
           <Words>{t("about.title")}</Words>
@@ -100,7 +101,10 @@ export default function Home({ theme, setTheme }) {
           <Reveal as="ol" className="rows timeline">
             {list("about.work").map((x) => (
               <li key={x.title}>
-                <span className="muted">{x.date}</span>
+                <div>
+                  <span className="muted">{x.date}</span>
+                  <img className="company" src={asset(x.logo)} width="200" height="200" alt="" loading="lazy" />
+                </div>
                 <div>
                   <strong>{x.title}</strong><span className="muted">{x.place}</span>
                   <p>{x.text}</p>

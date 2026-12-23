@@ -44,10 +44,10 @@
     "title": "Services",
     "intro": "Pour les PME, les commerces et les particuliers. Ces prestations sont proposées sous le nom Golden Edge Digital.",
     "items": [
-      { "title": "Sites et applications", "text": "Du site vitrine au tableau de bord, avec une interface claire et rapide, même sur un petit téléphone.", "list": ["Site vitrine et référencement", "Boutique en ligne", "Application web React", "API et intégrations"] },
-      { "title": "Automatisation et IA", "text": "Les questions qui reviennent, les commandes et les relances peuvent se traiter sans vous.", "list": ["Chatbot WhatsApp ou Messenger", "Réponses aux questions fréquentes", "Suivi des prospects et des commandes", "Assistant de support"] },
-      { "title": "Maison connectée", "text": "Installation et réglage, avec des scénarios adaptés à votre façon de vivre.", "list": ["Éclairage et équipements connectés", "Capteurs, caméras et alertes", "Scénarios sur mesure", "Assistance et maintenance"] },
-      { "title": "Affiches et visuels", "text": "Une image claire pour annoncer un événement, un produit ou une promotion.", "list": ["Affiches et flyers", "Visuels pour les réseaux sociaux"] }
+      { "icon": "app", "title": "Sites et applications", "text": "Du site vitrine au tableau de bord, avec une interface claire et rapide, même sur un petit téléphone.", "list": ["Site vitrine et référencement", "Boutique en ligne", "Application web React", "API et intégrations"] },
+      { "icon": "auto", "title": "Automatisation et IA", "text": "Les questions qui reviennent, les commandes et les relances peuvent se traiter sans vous.", "list": ["Chatbot WhatsApp ou Messenger", "Réponses aux questions fréquentes", "Suivi des prospects et des commandes", "Assistant de support"] },
+      { "icon": "home", "title": "Maison connectée", "text": "Installation et réglage, avec des scénarios adaptés à votre façon de vivre.", "list": ["Éclairage et équipements connectés", "Capteurs, caméras et alertes", "Scénarios sur mesure", "Assistance et maintenance"] },
+      { "icon": "poster", "title": "Affiches et visuels", "text": "Une image claire pour annoncer un événement, un produit ou une promotion.", "list": ["Affiches et flyers", "Visuels pour les réseaux sociaux"] }
     ]
   },
   "about": {
@@ -57,7 +57,7 @@
     "photo": "Portrait de Joël Elom Attisso",
     "workTitle": "Expérience",
     "work": [
-      { "date": "2 juillet au 30 septembre 2026", "title": "Stage chez Enagnon Transport", "place": "Société d’import-export, Lomé", "text": "J’ai conçu et développé l’application qui organise et suit l’activité de l’entreprise. J’y ai appris à partir des besoins du terrain pour construire un outil concret.", "project": "enagnon-transport" }
+      { "date": "2 juillet au 30 septembre 2026", "title": "Stage chez Enagnon Transport", "place": "Société d’import-export, Lomé", "text": "J’ai conçu et développé l’application qui organise et suit l’activité de l’entreprise. J’y ai appris à partir des besoins du terrain pour construire un outil concret.", "project": "enagnon-transport", "logo": "logo-set.webp" }
     ],
     "timelineTitle": "Formation",
     "timeline": [

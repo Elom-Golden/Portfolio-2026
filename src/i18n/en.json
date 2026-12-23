@@ -44,10 +44,10 @@
     "title": "Services",
     "intro": "For small businesses, shops and households. I offer these services under the name Golden Edge Digital.",
     "items": [
-      { "title": "Websites and apps", "text": "From a company site to a dashboard, with an interface that stays clear and fast on a small phone.", "list": ["Company site and SEO", "Online shop", "React web app", "APIs and integrations"] },
-      { "title": "Automation and AI", "text": "Repeat questions, orders and follow-ups can be handled without you.", "list": ["WhatsApp or Messenger chatbot", "Answers to common questions", "Lead and order tracking", "Support assistant"] },
-      { "title": "Smart home", "text": "Installation and setup, with scenes that fit the way you live.", "list": ["Connected lighting and devices", "Sensors, cameras and alerts", "Custom scenes", "Support and maintenance"] },
-      { "title": "Posters and visuals", "text": "A clear image to announce an event, a product or an offer.", "list": ["Posters and flyers", "Social media visuals"] }
+      { "icon": "app", "title": "Websites and apps", "text": "From a company site to a dashboard, with an interface that stays clear and fast on a small phone.", "list": ["Company site and SEO", "Online shop", "React web app", "APIs and integrations"] },
+      { "icon": "auto", "title": "Automation and AI", "text": "Repeat questions, orders and follow-ups can be handled without you.", "list": ["WhatsApp or Messenger chatbot", "Answers to common questions", "Lead and order tracking", "Support assistant"] },
+      { "icon": "home", "title": "Smart home", "text": "Installation and setup, with scenes that fit the way you live.", "list": ["Connected lighting and devices", "Sensors, cameras and alerts", "Custom scenes", "Support and maintenance"] },
+      { "icon": "poster", "title": "Posters and visuals", "text": "A clear image to announce an event, a product or an offer.", "list": ["Posters and flyers", "Social media visuals"] }
     ]
   },
   "about": {
@@ -57,7 +57,7 @@
     "photo": "Portrait of Joël Elom Attisso",
     "workTitle": "Experience",
     "work": [
-      { "date": "2 July to 30 September 2026", "title": "Internship at Enagnon Transport", "place": "Import-export company, Lomé", "text": "I designed and built the app that organises and tracks the company’s activity. Working inside the business taught me to start from real needs and turn them into a practical tool.", "project": "enagnon-transport" }
+      { "date": "2 July to 30 September 2026", "title": "Internship at Enagnon Transport", "place": "Import-export company, Lomé", "text": "I designed and built the app that organises and tracks the company’s activity. Working inside the business taught me to start from real needs and turn them into a practical tool.", "project": "enagnon-transport", "logo": "logo-set.webp" }
     ],
     "timelineTitle": "Education",
     "timeline": [
