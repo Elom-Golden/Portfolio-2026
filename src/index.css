@@ -42,7 +42,7 @@ main:focus { outline: none; }
 .muted { color: var(--muted); }
 .lead { font-size: 1.25rem; line-height: 1.5; }
 .wrap { width: min(100% - 2.5rem, 78rem); margin-inline: auto; }
-.section { padding-block: clamp(4rem, 9vw, 7.5rem); }
+.section { padding-block: clamp(2rem, 4.5vw, 3.75rem); }
 .band { background: color-mix(in srgb, var(--band) 72%, transparent); transition: background-color .6s; }
 .section-head { display: grid; gap: .75rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .section-head p { color: var(--muted); }
@@ -84,7 +84,7 @@ main:focus { outline: none; }
 .menu-btn { display: none; min-height: 2.75rem; padding: 0 .9rem; border: 1.5px solid var(--line); border-radius: 6px; background: none; font-weight: 600; }
 
 /* Accueil */
-.hero { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 12fr); gap: 2rem 3rem; align-items: center; padding-block: 1.5rem 4rem; min-height: calc(100svh - 4.5rem); }
+.hero { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 12fr); gap: 2rem 3rem; align-items: center; padding-block: 1.5rem 2rem; min-height: calc(100svh - 4.5rem); }
 .hero-text { display: grid; gap: 1.6rem; }
 .hero-text p { font-size: 1.15rem; color: var(--muted); max-width: 46ch; }
 
@@ -336,7 +336,7 @@ figure.is-mob:nth-child(3) { transition-delay: .12s; } figure.is-mob:nth-child(4
 
 @media (max-width: 60rem) {
   .hero, .project, .about, .contact, .case-body { grid-template-columns: minmax(0, 1fr); }
-  .hero { min-height: 0; padding-block: 1.5rem 3rem; }
+  .hero { min-height: 0; padding-block: 1.5rem 1.5rem; }
   .project { gap: 1.5rem; }
   .service { grid-template-columns: 1fr 1fr; }
   .service h3 { grid-column: 1 / -1; }
