@@ -17,6 +17,7 @@ npm run lint
 - CV : remplacer `public/cv.pdf`
 - Photo : remplacer `public/portrait.webp` (format 4:5)
 - Couleurs : variables en haut de `src/index.css`
+- Animations : section « Apparitions » de `src/index.css` ; fond animé : `src/components/Backdrop.jsx`
 
 `npm run build:preview` produit un aperçu autonome, sans réécriture d'adresses.
 `vercel.json` renvoie toutes les adresses vers `index.html`. Sur un autre hébergeur, prévoir la même règle.

@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { Reveal, Words } from "../components/Reveal";
 import { Duo, Shot } from "../components/Shots";
 import projects from "../data/projects";
 
@@ -18,11 +19,11 @@ export default function Project() {
   const next = projects[(index + 1) % projects.length];
 
   return (
-    <article className="wrap case">
+    <article key={p.id} className="wrap case">
       {back}
-      <h1>{p.title}</h1>
+      <Words as="h1">{p.title}</Words>
       <p className="lead">{p.summary[lang]}</p>
-      {p.desk && <Duo project={p} eager />}
+      {p.desk && <Reveal className="case-shot"><Duo project={p} eager /></Reveal>}
 
       <div className="case-body">
         <dl className="facts">
@@ -33,7 +34,7 @@ export default function Project() {
         <div>
           <p>{p.description[lang]}</p>
           <h2>{t("projects.points")}</h2>
-          <ul className="points">{p.points[lang].map((x) => <li key={x}>{x}</li>)}</ul>
+          <Reveal as="ul" className="rows points">{p.points[lang].map((x) => <li key={x}>{x}</li>)}</Reveal>
           <div className="actions">
             {p.links.live && <a className="btn btn-main" href={p.links.live} target="_blank" rel="noreferrer">{t("projects.live")}</a>}
             {p.links.github && <a className="btn" href={p.links.github} target="_blank" rel="noreferrer">{t("projects.code")}</a>}
@@ -44,10 +45,10 @@ export default function Project() {
       {p.gallery.length > 0 && (
         <div className="gallery">
           {p.gallery.map((g) => (
-            <figure key={g.img} className={`is-${g.kind}`}>
+            <Reveal as="figure" key={g.img} className={`is-${g.kind}`}>
               <Shot img={g.img} kind={g.kind} alt={g[lang]} />
               <figcaption>{g[lang]}</figcaption>
-            </figure>
+            </Reveal>
           ))}
         </div>
       )}

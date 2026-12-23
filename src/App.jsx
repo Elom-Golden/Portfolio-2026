@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import Backdrop from "./components/Backdrop";
 import Home from "./pages/Home";
 import Project from "./pages/Project";
 import { read, save } from "./lib/storage";
@@ -37,6 +38,7 @@ export default function App() {
         e.preventDefault();
         document.getElementById("contenu")?.focus();
       }}>{t("nav.skip")}</a>
+      <Backdrop />
       <ScrollManager />
       <Header theme={theme} setTheme={setTheme} />
       <main id="contenu" tabIndex={-1}>

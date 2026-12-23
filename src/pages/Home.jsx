@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import HomeDemo from "../components/HomeDemo";
 import ContactForm from "../components/ContactForm";
+import { Reveal, Words } from "../components/Reveal";
 import { Duo } from "../components/Shots";
 import projects from "../data/projects";
 import { asset, CV, EMAIL, GITHUB, LINKEDIN, PHONE_LABEL, whatsappLink } from "../data/links";
@@ -18,7 +19,7 @@ export default function Home({ theme, setTheme }) {
     <>
       <section className="hero wrap">
         <div className="hero-text">
-          <h1>{t("hero.title")}</h1>
+          <Words as="h1">{t("hero.title")}</Words>
           <p>{t("hero.text")}</p>
           <div className="actions">
             <Link className="btn btn-main" to="/" state={{ section: "projets" }}>{t("hero.projects")}</Link>
@@ -29,12 +30,12 @@ export default function Home({ theme, setTheme }) {
       </section>
 
       <section id="projets" className="section wrap">
-        <div className="section-head">
-          <h2>{t("projects.title")}</h2>
+        <Reveal className="section-head">
+          <Words>{t("projects.title")}</Words>
           <p>{t("projects.intro")}</p>
-        </div>
+        </Reveal>
         {projects.map((p) => (
-          <article key={p.id} className={p.desk ? "project" : "project project-plain"}>
+          <Reveal as="article" key={p.id} className={p.desk ? "project" : "project project-plain"}>
             {p.desk && <Duo project={p} />}
             <div className="project-text">
               <h3><Link to={`/projets/${p.id}`}>{p.title}</Link></h3>
@@ -42,68 +43,70 @@ export default function Home({ theme, setTheme }) {
               <p className="muted">{p.stack.join(", ")}</p>
               <span className="link" aria-hidden="true">{t("projects.open")}</span>
             </div>
-          </article>
+          </Reveal>
         ))}
       </section>
 
       <section id="services" className="band">
         <div className="wrap section">
-          <div className="section-head">
-            <h2>{t("services.title")}</h2>
+          <Reveal className="section-head">
+            <Words>{t("services.title")}</Words>
             <p>{t("services.intro")}</p>
-          </div>
+          </Reveal>
           <div className="services">
             {list("services.items").map((s) => (
-              <div key={s.title} className="service">
+              <Reveal key={s.title} className="service">
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
                 <ul>{s.list.map((x) => <li key={x}>{x}</li>)}</ul>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section id="parcours" className="section wrap about">
-        <div className="about-side">
+        <Reveal className="about-side">
           <img src={asset("portrait.webp")} width="400" height="500" alt={t("about.photo")} loading="lazy" />
-        </div>
+        </Reveal>
         <div className="about-main">
-          <h2>{t("about.title")}</h2>
-          <p className="lead">{t("about.lead")}</p>
-          <p>{t("about.text")}</p>
+          <Words>{t("about.title")}</Words>
+          <Reveal className="about-text">
+            <p className="lead">{t("about.lead")}</p>
+            <p>{t("about.text")}</p>
+          </Reveal>
 
           <h3>{t("about.timelineTitle")}</h3>
-          <ol className="timeline">
+          <Reveal as="ol" className="rows timeline">
             {list("about.timeline").map((x) => (
               <li key={x.title}>
                 <span className="muted">{x.date}</span>
                 <div><strong>{x.title}</strong><span className="muted">{x.place}</span></div>
               </li>
             ))}
-          </ol>
+          </Reveal>
 
           <h3>{t("about.skillsTitle")}</h3>
-          <dl className="skills">
+          <Reveal as="dl" className="rows skills">
             {list("about.skills").map((s) => (
               <div key={s.name}><dt>{s.name}</dt><dd>{s.list}</dd></div>
             ))}
-          </dl>
+          </Reveal>
         </div>
       </section>
 
       <section id="contact" className="band">
         <div className="wrap section contact">
           <div>
-            <h2>{t("contact.title")}</h2>
+            <Words>{t("contact.title")}</Words>
             <p>{t("contact.intro")}</p>
             <h3>{t("contact.direct")}</h3>
-            <ul className="direct">
+            <Reveal as="ul" className="direct">
               <li><a className="link" href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
               <li><a className="link" href={whatsappLink(t("contact.hello"))} target="_blank" rel="noreferrer">WhatsApp {PHONE_LABEL}</a></li>
               <li><a className="link" href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a></li>
               <li><a className="link" href={GITHUB} target="_blank" rel="noreferrer">GitHub</a></li>
-            </ul>
+            </Reveal>
           </div>
           <ContactForm />
         </div>

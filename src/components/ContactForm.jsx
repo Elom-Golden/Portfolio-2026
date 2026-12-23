@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Reveal } from "./Reveal";
 import { mailLink, whatsappLink } from "../data/links";
 
 const SUBJECTS = ["job", "client", "auto", "home"];
@@ -25,7 +26,7 @@ export default function ContactForm() {
   };
 
   return (
-    <form className="form" onSubmit={submit} noValidate>
+    <Reveal as="form" className="form" onSubmit={submit} noValidate>
       <fieldset>
         <legend>{t("contact.subject")}</legend>
         <div className="choices">
@@ -58,6 +59,6 @@ export default function ContactForm() {
         <button className="btn btn-main" value="whatsapp">{t("contact.whatsapp")}</button>
         <button className="btn" value="email">{t("contact.email")}</button>
       </div>
-    </form>
+    </Reveal>
   );
 }
