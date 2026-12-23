@@ -1,6 +1,6 @@
 {
   "meta": { "title": "Elom Joël Attisso, développeur full stack à Lomé" },
-  "nav": { "projects": "Projets", "services": "Services", "about": "Parcours", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Fermer", "skip": "Aller au contenu", "toDay": "Passer en mode jour", "toNight": "Passer en mode nuit", "lang": "Switch to English" },
+  "nav": { "projects": "Projets", "posters": "Affiches", "services": "Services", "about": "Parcours", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Fermer", "skip": "Aller au contenu", "toDay": "Passer en mode jour", "toNight": "Passer en mode nuit", "lang": "Switch to English" },
   "hero": {
     "titles": ["Des applications web et mobiles. Et des maisons qui leur répondent.", "Des outils de gestion pensés pour votre métier.", "Des tâches répétitives qui se font sans vous.", "Des affiches et des visuels qui se remarquent."],
     "text": "Je suis Joël Elom Attisso, développeur full stack à Lomé. Je cherche un poste ou un stage en entreprise, et je prends des projets clients.",
@@ -34,13 +34,20 @@
     "points": "Ce que contient le projet",
     "missing": "Ce projet n’existe pas ou a changé d’adresse."
   },
+  "posters": {
+    "title": "Affiches et visuels",
+    "intro": "Des affiches, des flyers et des visuels pour les réseaux sociaux.",
+    "enlarge": "Agrandir : {{name}}",
+    "close": "Fermer", "previous": "Précédente", "next": "Suivante"
+  },
   "services": {
     "title": "Services",
     "intro": "Pour les PME, les commerces et les particuliers. Ces prestations sont proposées sous le nom Golden Edge Digital.",
     "items": [
       { "title": "Sites et applications", "text": "Du site vitrine au tableau de bord, avec une interface claire et rapide, même sur un petit téléphone.", "list": ["Site vitrine et référencement", "Boutique en ligne", "Application web React", "API et intégrations"] },
       { "title": "Automatisation et IA", "text": "Les questions qui reviennent, les commandes et les relances peuvent se traiter sans vous.", "list": ["Chatbot WhatsApp ou Messenger", "Réponses aux questions fréquentes", "Suivi des prospects et des commandes", "Assistant de support"] },
-      { "title": "Maison connectée", "text": "Installation et réglage, avec des scénarios adaptés à votre façon de vivre.", "list": ["Éclairage et équipements connectés", "Capteurs, caméras et alertes", "Scénarios sur mesure", "Assistance et maintenance"] }
+      { "title": "Maison connectée", "text": "Installation et réglage, avec des scénarios adaptés à votre façon de vivre.", "list": ["Éclairage et équipements connectés", "Capteurs, caméras et alertes", "Scénarios sur mesure", "Assistance et maintenance"] },
+      { "title": "Affiches et visuels", "text": "Une image claire pour annoncer un événement, un produit ou une promotion.", "list": ["Affiches et flyers", "Visuels pour les réseaux sociaux"] }
     ]
   },
   "about": {
@@ -50,12 +57,12 @@
     "photo": "Portrait de Joël Elom Attisso",
     "workTitle": "Expérience",
     "work": [
-      { "date": "2026", "title": "Stage chez Enagnon Transport", "place": "Société d’import-export, Lomé", "text": "J’ai conçu et développé l’application qui organise et suit l’activité de l’entreprise. J’y ai appris à partir des besoins du terrain pour construire un outil concret.", "project": "enagnon-transport" }
+      { "date": "2 juillet au 30 septembre 2026", "title": "Stage chez Enagnon Transport", "place": "Société d’import-export, Lomé", "text": "J’ai conçu et développé l’application qui organise et suit l’activité de l’entreprise. J’y ai appris à partir des besoins du terrain pour construire un outil concret.", "project": "enagnon-transport" }
     ],
     "timelineTitle": "Formation",
     "timeline": [
-      { "date": "Janv. 2025 à janv. 2026", "title": "D-CLIC, développement web avancé", "place": "Organisation internationale de la Francophonie" },
-      { "date": "Juillet 2025", "title": "BTS en développement d’applications", "place": "DEFITECH, Lomé" },
+      { "date": "Janv. 2025 à janv. 2026", "title": "D-CLIC, développement web", "place": "Organisation internationale de la Francophonie", "proof": "dclic" },
+      { "date": "Juillet 2025", "title": "BTS en développement d’applications", "place": "DEFITECH, Lomé", "proof": "bts" },
       { "date": "Janv. à févr. 2025", "title": "Formation en graphisme", "place": "Affiches, flyers et visuels" },
       { "date": "2022", "title": "Baccalauréat", "place": "C.S. Le Savoir, Lomé" }
     ],
@@ -73,7 +80,7 @@
     "title": "Parlons-en",
     "intro": "Écrivez votre message ici. Il s’ouvrira dans WhatsApp ou dans votre messagerie, prêt à envoyer.",
     "subject": "C’est à propos de",
-    "subjects": { "job": "Un poste ou un stage", "client": "Un site ou une application", "auto": "Une automatisation", "home": "Une maison connectée" },
+    "subjects": { "job": "Un poste ou un stage", "client": "Un site ou une application", "auto": "Une automatisation", "home": "Une maison connectée", "poster": "Une affiche ou un visuel" },
     "name": "Votre nom",
     "message": "Votre message",
     "placeholder": "Quelques lignes sur le contexte, le besoin et les délais",

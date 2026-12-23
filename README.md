@@ -13,6 +13,7 @@ npm run lint
 
 - Textes : `src/i18n/fr.json` et `src/i18n/en.json`
 - Projets : `src/data/projects.js`, images dans `public/projects/`
+- Affiches : `src/data/images.js`, images dans `public/posters/` (grande version et vignette `-s`)
 - Coordonnées : `src/data/links.js`
 - CV : modifier `cv/cv.html`, puis l’imprimer en PDF vers `public/cv.pdf`
 - Photo : remplacer `public/portrait.webp` (format 4:5)

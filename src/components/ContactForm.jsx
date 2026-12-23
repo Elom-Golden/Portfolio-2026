@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Reveal } from "./Reveal";
 import { mailLink, whatsappLink } from "../data/links";
 
-const SUBJECTS = ["job", "client", "auto", "home"];
+const SUBJECTS = ["job", "client", "auto", "home", "poster"];
 
 export default function ContactForm() {
   const { t } = useTranslation();

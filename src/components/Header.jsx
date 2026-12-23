@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { CV } from "../data/links";
 
-const SECTIONS = [["projets", "projects"], ["services", "services"], ["parcours", "about"], ["contact", "contact"]];
+const SECTIONS = [["projets", "projects"], ["affiches", "posters"], ["services", "services"], ["parcours", "about"], ["contact", "contact"]];
 
 export default function Header({ theme, setTheme }) {
   const { t, i18n } = useTranslation();

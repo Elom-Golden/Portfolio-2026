@@ -1,6 +1,6 @@
 {
   "meta": { "title": "Elom Joël Attisso, full stack developer in Lomé" },
-  "nav": { "projects": "Projects", "services": "Services", "about": "Background", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Close", "skip": "Skip to content", "toDay": "Switch to day mode", "toNight": "Switch to night mode", "lang": "Passer en français" },
+  "nav": { "projects": "Projects", "posters": "Posters", "services": "Services", "about": "Background", "contact": "Contact", "cv": "CV", "menu": "Menu", "close": "Close", "skip": "Skip to content", "toDay": "Switch to day mode", "toNight": "Switch to night mode", "lang": "Passer en français" },
   "hero": {
     "titles": ["Web and mobile apps. And homes that answer them.", "Management tools designed around your work.", "Repetitive tasks that get done without you.", "Posters and visuals that get noticed."],
     "text": "I’m Joël Elom Attisso, a full stack developer in Lomé, Togo. I’m looking for a job or an internship, and I take on client projects.",
@@ -34,13 +34,20 @@
     "points": "What’s in the project",
     "missing": "This project doesn’t exist or has moved."
   },
+  "posters": {
+    "title": "Posters and visuals",
+    "intro": "Posters, flyers and visuals for social media.",
+    "enlarge": "Enlarge: {{name}}",
+    "close": "Close", "previous": "Previous", "next": "Next"
+  },
   "services": {
     "title": "Services",
     "intro": "For small businesses, shops and households. I offer these services under the name Golden Edge Digital.",
     "items": [
       { "title": "Websites and apps", "text": "From a company site to a dashboard, with an interface that stays clear and fast on a small phone.", "list": ["Company site and SEO", "Online shop", "React web app", "APIs and integrations"] },
       { "title": "Automation and AI", "text": "Repeat questions, orders and follow-ups can be handled without you.", "list": ["WhatsApp or Messenger chatbot", "Answers to common questions", "Lead and order tracking", "Support assistant"] },
-      { "title": "Smart home", "text": "Installation and setup, with scenes that fit the way you live.", "list": ["Connected lighting and devices", "Sensors, cameras and alerts", "Custom scenes", "Support and maintenance"] }
+      { "title": "Smart home", "text": "Installation and setup, with scenes that fit the way you live.", "list": ["Connected lighting and devices", "Sensors, cameras and alerts", "Custom scenes", "Support and maintenance"] },
+      { "title": "Posters and visuals", "text": "A clear image to announce an event, a product or an offer.", "list": ["Posters and flyers", "Social media visuals"] }
     ]
   },
   "about": {
@@ -50,12 +57,12 @@
     "photo": "Portrait of Joël Elom Attisso",
     "workTitle": "Experience",
     "work": [
-      { "date": "2026", "title": "Internship at Enagnon Transport", "place": "Import-export company, Lomé", "text": "I designed and built the app that organises and tracks the company’s activity. Working inside the business taught me to start from real needs and turn them into a practical tool.", "project": "enagnon-transport" }
+      { "date": "2 July to 30 September 2026", "title": "Internship at Enagnon Transport", "place": "Import-export company, Lomé", "text": "I designed and built the app that organises and tracks the company’s activity. Working inside the business taught me to start from real needs and turn them into a practical tool.", "project": "enagnon-transport" }
     ],
     "timelineTitle": "Education",
     "timeline": [
-      { "date": "Jan 2025 to Jan 2026", "title": "D-CLIC, advanced web development", "place": "Organisation internationale de la Francophonie" },
-      { "date": "July 2025", "title": "BTS in application development", "place": "DEFITECH, Lomé" },
+      { "date": "Jan 2025 to Jan 2026", "title": "D-CLIC, web development", "place": "Organisation internationale de la Francophonie", "proof": "dclic" },
+      { "date": "July 2025", "title": "BTS in application development", "place": "DEFITECH, Lomé", "proof": "bts" },
       { "date": "Jan to Feb 2025", "title": "Graphic design course", "place": "Posters, flyers and visuals" },
       { "date": "2022", "title": "Baccalauréat", "place": "C.S. Le Savoir, Lomé" }
     ],
@@ -73,7 +80,7 @@
     "title": "Let’s talk",
     "intro": "Write your message here. It opens in WhatsApp or your email app, ready to send.",
     "subject": "It’s about",
-    "subjects": { "job": "A job or internship", "client": "A website or app", "auto": "An automation", "home": "A smart home" },
+    "subjects": { "job": "A job or internship", "client": "A website or app", "auto": "An automation", "home": "A smart home", "poster": "A poster or visual" },
     "name": "Your name",
     "message": "Your message",
     "placeholder": "A few lines on the context, the need and the timing",

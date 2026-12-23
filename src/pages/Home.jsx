@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import HomeDemo from "../components/HomeDemo";
@@ -6,6 +6,8 @@ import Typed from "../components/Typed";
 import ContactForm from "../components/ContactForm";
 import { Reveal, Words } from "../components/Reveal";
 import { Duo } from "../components/Shots";
+import Lightbox, { Thumb } from "../components/Lightbox";
+import { posters, proofs } from "../data/images";
 import projects from "../data/projects";
 import { asset, CV, EMAIL, GITHUB, LINKEDIN, PHONE_LABEL, whatsappLink } from "../data/links";
 
@@ -13,6 +15,8 @@ export default function Home({ theme, setTheme }) {
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
   const list = (key) => t(key, { returnObjects: true });
+
+  const [viewer, setViewer] = useState(null); // { items, index }
 
   useEffect(() => { document.title = t("meta.title"); }, [t]);
 
@@ -48,6 +52,21 @@ export default function Home({ theme, setTheme }) {
         ))}
       </section>
 
+      <section id="affiches" className="section wrap posters-section">
+        <Reveal className="section-head">
+          <Words>{t("posters.title")}</Words>
+          <p>{t("posters.intro")}</p>
+        </Reveal>
+        <div className="posters">
+          {posters.map((p, index) => (
+            <Reveal as="figure" key={p.src}>
+              <Thumb image={p} onOpen={() => setViewer({ items: posters, index })} />
+              <figcaption>{p[lang]}</figcaption>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       <section id="services" className="band">
         <div className="wrap section">
           <Reveal className="section-head">
@@ -68,7 +87,7 @@ export default function Home({ theme, setTheme }) {
 
       <section id="parcours" className="section wrap about">
         <Reveal className="about-side">
-          <img src={asset("portrait.webp")} width="400" height="500" alt={t("about.photo")} loading="lazy" />
+          <img src={asset("portrait.webp")} width="800" height="1000" alt={t("about.photo")} loading="lazy" />
         </Reveal>
         <div className="about-main">
           <Words>{t("about.title")}</Words>
@@ -96,7 +115,10 @@ export default function Home({ theme, setTheme }) {
             {list("about.timeline").map((x) => (
               <li key={x.title}>
                 <span className="muted">{x.date}</span>
-                <div><strong>{x.title}</strong><span className="muted">{x.place}</span></div>
+                <div>
+                  <strong>{x.title}</strong><span className="muted">{x.place}</span>
+                  {x.proof && <Thumb image={proofs[x.proof]} className="proof" onOpen={() => setViewer({ items: [proofs[x.proof]], index: 0 })} />}
+                </div>
               </li>
             ))}
           </Reveal>
@@ -115,6 +137,7 @@ export default function Home({ theme, setTheme }) {
           <div>
             <Words>{t("contact.title")}</Words>
             <p>{t("contact.intro")}</p>
+            <img className="contact-photo" src={asset("portrait-2.webp")} width="640" height="766" alt={t("about.photo")} loading="lazy" />
             <h3>{t("contact.direct")}</h3>
             <Reveal as="ul" className="direct">
               <li><a className="link" href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
@@ -126,6 +149,8 @@ export default function Home({ theme, setTheme }) {
           <ContactForm />
         </div>
       </section>
+
+      {viewer && <Lightbox {...viewer} onMove={(index) => setViewer({ ...viewer, index })} onClose={() => setViewer(null)} />}
     </>
   );
 }
